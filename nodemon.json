@@ -1,0 +1,7 @@
+{
+  "watch": ["Src"],
+  "ext": "ts",
+  
+  "exec": "npx ts-node Src/index.ts"
+
+}
